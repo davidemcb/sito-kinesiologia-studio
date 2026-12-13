@@ -144,6 +144,7 @@ SPECIALITA_TRATTAMENTI = '''<section class="section" id="specialita">
       <span class="prob-icon">😬</span><h3>Mandibola, bruxismo e ATM</h3><p>Mascella rigida al risveglio, clic quando apri la bocca. In collaborazione con il dentista.</p><span class="more">Vedi la pagina →</span></a><a class="card prob-card" href="cefalea.html">
       <span class="prob-icon">🤕</span><h3>Mal di testa che parte dal collo</h3><p>Quando il collo c'entra davvero, e quando invece la strada è un'altra.</p><span class="more">Vedi la pagina →</span></a><a class="card prob-card" href="diaframma.html">
       <span class="prob-icon">🫁</span><h3>Respiro corto e tensione allo stomaco</h3><p>Il diaframma è il punto dove la tensione smette di essere un'idea e diventa muscolo.</p><span class="more">Vedi la pagina →</span></a></div>
+    <p class="intro" style="margin-top:22px;">Cerchi una tecnica precisa? <a href="linfodrenaggio-vodder.html">Linfodrenaggio manuale metodo Vodder: a cosa serve, benefici e controindicazioni →</a></p>
   </div>
 </section>
 '''
@@ -863,7 +864,7 @@ document.querySelectorAll('.corso-card').forEach(function (card) {{
     body = """<section class="page-head"><div class="wrap narrow"><h1>Pagina non trovata</h1><p class="lead">Il sito è stato rinnovato e alcuni vecchi indirizzi non esistono più. Prova dalla <a href="/index.html">home</a> o dal <a href="/blog/index.html">blog</a>.</p></div></section>"""
     write('404.html', layout('Pagina non trovata — Kinesiologia Studio', 'Pagina non trovata', body, canonical='404.html'))
     urls = ['', 'prima-valutazione.html', 'trattamenti.html', 'chi-sono.html', 'contatti.html', 'regala.html', 'app.html', 'formazione.html', 'blog/index.html',
-            'sinusite.html', 'atm.html', 'cefalea.html', 'diaframma.html'] + \
+            'sinusite.html', 'atm.html', 'cefalea.html', 'diaframma.html', 'linfodrenaggio-vodder.html'] + \
            ['problemi/%s.html' % p['slug'] for p in PROBLEMI] + [a['url'] for a in arts] + \
            (['corpo/index.html'] + ['corpo/%s.html' % v['slug'] for v in anat] if anat else [])
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
