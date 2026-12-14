@@ -3,8 +3,15 @@ window.CookieConsent = window.CookieConsent || {};
 
 // Initialize CookieConsent library
 (function() {
+  // Libreria vanilla-cookieconsent 3.0.1 (pacchetto npm: il vecchio indirizzo
+  // /gh/orestbida/cookieconsent@3.0.1/cookieconsent.umd.js rispondeva 404 e il
+  // banner non è mai comparso). Serve anche il suo CSS.
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.0.1/dist/cookieconsent.css';
+  document.head.appendChild(css);
   const script = document.createElement('script');
-  script.src = 'https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/cookieconsent.umd.js';
+  script.src = 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.0.1/dist/cookieconsent.umd.js';
   script.onload = function() {
     // Configure CookieConsent
     CookieConsent.run({
