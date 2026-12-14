@@ -57,8 +57,11 @@ window.CookieConsent = window.CookieConsent || {};
 
   // Load Google tag when marketing consent is given
   window.loadGoogleTag = function() {
-    const consentLevel = CookieConsent.getCategories();
-    if (consentLevel && consentLevel.marketing) {
+    // cookieconsent 3.x: la categoria accettata si chiede con acceptedCategory()
+    // (getCategories() non esiste e per mesi ha impedito al tag di partire).
+    var marketingOk = false;
+    try { marketingOk = CookieConsent.acceptedCategory('marketing'); } catch (e) {}
+    if (marketingOk) {
       // Only load gtag if not already loaded
       if (!window.gtag) {
         const gtag_script = document.createElement('script');

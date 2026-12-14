@@ -186,13 +186,15 @@ In funzione della finalità, si distinguono: **cookies tecnici** (di navigazione
 
 ### I cookies di questo sito
 
-Questo sito utilizza due sole categorie di cookies propri, descritte di seguito.
+Questo sito utilizza due sole categorie di cookies propri, descritte di seguito, più un servizio di statistiche senza cookies.
 
 **Cookie tecnico del consenso.** Alla prima visita compare un banner per la gestione dei cookies: la scelta dell'utente viene memorizzata in un cookie tecnico (cc_cookie), necessario a ricordare la preferenza espressa. In quanto cookie tecnico, non richiede consenso.
 
-**Cookies di marketing (Google Ads).** Solo se l'utente acconsente tramite il banner viene caricato il tag di Google Ads (Google Ireland Limited), che può installare cookies per misurare le conversioni delle campagne pubblicitarie del Titolare (ad esempio i clic sui pulsanti "Chiama" e "Prenota"), con indirizzo IP anonimizzato. Senza consenso il tag non viene caricato e nessun cookie di marketing viene installato. La scelta può essere revocata in qualsiasi momento eliminando i cookies dal browser: alla visita successiva il banner verrà riproposto. Per maggiori informazioni si rinvia all'informativa di Google: policies.google.com/privacy.
+**Cookies di marketing (Google Ads).** Solo se l'utente acconsente tramite il banner viene caricato il tag di Google Ads (Google Ireland Limited), che può installare cookies per misurare le conversioni delle campagne pubblicitarie del Titolare (il clic sul pulsante "Chiama" e la prenotazione confermata tramite il calendario Calendly aperto sulla pagina), con indirizzo IP anonimizzato. Senza consenso il tag non viene caricato e nessun cookie di marketing viene installato. La scelta può essere revocata in qualsiasi momento eliminando i cookies dal browser: alla visita successiva il banner verrà riproposto. Per maggiori informazioni si rinvia all'informativa di Google: policies.google.com/privacy.
 
-I caratteri tipografici sono caricati da Google Fonts. I servizi esterni raggiungibili tramite link o pulsanti — Calendly per la prenotazione, WhatsApp, SumUp per i pagamenti dei voucher, Google Maps — possono installare propri cookies sulle rispettive pagine, in qualità di autonomi titolari: si rinvia alle loro informative.
+**Statistiche di visita (Cloudflare Web Analytics).** Per contare le visite alle pagine il sito usa Cloudflare Web Analytics (Cloudflare, Inc.), che non installa cookies, non usa localStorage e non raccoglie identificativi della persona né l'indirizzo IP a fini di tracciamento: misura solo pagine viste, pagina di provenienza, tipo di dispositivo e paese, in forma aggregata. Non richiede consenso. Informativa: www.cloudflare.com/privacypolicy.
+
+I caratteri tipografici sono caricati da Google Fonts. Il calendario delle prenotazioni di Calendly può aprirsi direttamente sulla pagina: Calendly riceve, insieme alla prenotazione, l'indicazione della pagina del sito da cui è partita e, se si arriva da un annuncio, il canale pubblicitario. I servizi esterni raggiungibili tramite link o pulsanti — Calendly per la prenotazione, WhatsApp, SumUp per i pagamenti dei voucher, Google Maps — possono installare propri cookies sulle rispettive pagine, in qualità di autonomi titolari: si rinvia alle loro informative.
 
 ### Come controllare o eliminare i cookies
 
