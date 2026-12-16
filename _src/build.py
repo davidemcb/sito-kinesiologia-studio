@@ -387,6 +387,13 @@ def build():
     <h2>Esperienze individuali, non promesse</h2>
     <p class="intro">Ogni caso è diverso e nessuna recensione garantisce lo stesso risultato a un'altra persona. Le riporto perché raccontano, meglio di me, cosa cambia quando prima si capisce e poi si interviene.</p>
     {review_cards(RECENSIONI[:3])}
+    <figure class="review" style="max-width:340px;margin:0 auto 1.5em;padding:12px;">
+      <video controls playsinline preload="none" poster="assets/video/recensione-eli-piedi.jpg" aria-label="Video recensione: Eli, piedi rigidi" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;">
+        <source src="assets/video/recensione-eli-piedi.mp4" type="video/mp4">
+      </video>
+      <blockquote style="margin:12px 6px 4px;">«Adesso è tutto morbido, rilassato. Sto molto meglio.»</blockquote>
+      <figcaption style="margin:0 6px 6px;">Eli, piedi rigidi · video girato a fine seduta</figcaption>
+    </figure>
     <p class="center"><a class="btn btn-ghost" href="{SITE['google_reviews']}" target="_blank" rel="noopener">Tutte le 128 recensioni su Google</a></p>
   </div>
 </section>
