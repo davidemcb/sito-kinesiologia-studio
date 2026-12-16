@@ -501,6 +501,17 @@ def build():
   <figure class="photo"><img src="assets/trattamento2.jpg" alt="Trattamento del collo in studio" loading="lazy"></figure>
 </div></section>
 <section class="section"><div class="wrap">
+  <p class="eyebrow">Come lavoro</p>
+  <h2>Un esempio dal vivo: il piede</h2>
+  <p class="intro">Una dimostrazione in fiera: prima lo strumento in legno, poi le mani. Un lavoro lento e rilassante, che parte dal piede perché da lì il carico sale a tutto il resto.</p>
+  <figure style="max-width:340px;margin:0 auto 1.5em;">
+    <video controls playsinline preload="none" poster="assets/video/piede-dimostrazione.jpg" aria-label="Video: dimostrazione di trattamento del piede" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;">
+      <source src="assets/video/piede-dimostrazione.mp4" type="video/mp4">
+    </video>
+    <figcaption style="margin:10px 6px 6px;text-align:center;font-size:14px;color:var(--muted);">Trattamento del piede · dimostrazione dal vivo</figcaption>
+  </figure>
+</div></section>
+<section class="section"><div class="wrap">
   <div class="grid-3">{tr}</div>
   <p class="note">{esc(TRATTAMENTI['nota'])}</p>
 </div></section>
