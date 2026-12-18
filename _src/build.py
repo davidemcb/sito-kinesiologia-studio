@@ -230,6 +230,7 @@ def layout(title, desc, body, depth=0, canonical='', og_type='website', extra_he
   </div>
 </footer>
 <script src="{p}assets/site.js"></script>
+<script src="/assets/condividi.js?v=1" defer></script>
 <script src="{p}assets/conversion-events.js"></script>
 <script>
 // Conversioni Google Ads: ogni link "tel:" conta come Chiama, ogni link a
